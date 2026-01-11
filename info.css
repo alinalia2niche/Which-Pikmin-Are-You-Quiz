@@ -1,0 +1,130 @@
+body{
+    background-color: rgb(196, 218, 177);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-image: url(2.png);
+    font-family: monospace;
+}
+
+#title{
+    font-size: 40px;
+    border: 10px double #47622A;
+    padding: 10px;
+    background-color: #a7cf9c;
+}
+
+.picture{
+    position: absolute;
+    height: 350px;
+}
+
+#red{
+    transform: translate(-460px, 300px);
+}
+
+#rock{
+    transform: translate(-400px, 700px);
+}
+
+#yellow{
+    transform: translate(-380px, 1070px);
+}
+
+#winged{
+    transform: translate(-420px, 1500px);
+}
+
+#blue{
+    transform: translate(-420px, 1900px);
+}
+
+#white{
+    transform: translate(-420px, 2250px);
+}
+
+#purple{
+    transform: translate(-430px, 2650px);
+}
+
+.text{
+    position: absolute;
+    height: 30px;
+    width: 800px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+#red1{
+    transform: translate(200px, 330px);
+}
+
+
+#rock1{
+    transform: translate(200px, 700px);
+    color: white;
+    
+}
+
+#yellow1{
+    transform: translate(200px, 1100px);
+    
+}
+
+#winged1{
+    transform: translate(200px, 1500px);
+    
+}
+
+#blue1{
+    transform: translate(200px, 1910px);
+    
+}
+
+#white1{
+    transform: translate(200px, 2280px);
+    
+}
+#purple1{
+    transform: translate(200px, 2650px);
+    
+}
+#red11{
+    background-color: tomato;
+}
+
+#rock11{
+    background-color: black;    
+}
+
+#yellow11{
+    background-color: yellow;
+}
+
+#winged11{
+    background-color: rgb(205, 81, 141);
+}
+
+#blue11{
+    background-color: rgb(92, 92, 205);
+}
+#white11{
+    background-color: white;
+}
+#purple11{
+    background-color: rgb(167, 50, 167);
+}
+
+.button{
+    border: 7px double green;
+    background-color: #cee8c7;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.button:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
